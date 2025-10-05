@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Cache directory for temporary shares (e.g. attachments) -->
+    <cache-path
+        name="cache"
+        path="." />
+    <!-- Files directory for persistent shares if needed -->
+    <files-path
+        name="files"
+        path="." />
+    <!-- External cache and files if you use them -->
+    <external-cache-path
+        name="external_cache"
+        path="." />
+    <external-files-path
+        name="external_files"
+        path="." />
+</paths>
+
+

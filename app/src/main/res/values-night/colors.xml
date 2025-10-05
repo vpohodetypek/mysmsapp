@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 Dark Theme Color Palette -->
+    
+    <!-- Primary Colors (Blue) - Dark Theme -->
+    <color name="primary_dark">#90CAF9</color>
+    <color name="on_primary_dark">#003258</color>
+    <color name="primary_container_dark">#004881</color>
+    <color name="on_primary_container_dark">#BBDEFB</color>
+    
+    <!-- Secondary Colors (Teal) - Dark Theme -->
+    <color name="secondary_dark">#80CBC4</color>
+    <color name="on_secondary_dark">#003731</color>
+    <color name="secondary_container_dark">#004D40</color>
+    <color name="on_secondary_container_dark">#B2DFDB</color>
+    
+    <!-- Tertiary Colors (Purple) - Dark Theme -->
+    <color name="tertiary_dark">#CE93D8</color>
+    <color name="on_tertiary_dark">#4A148C</color>
+    <color name="tertiary_container_dark">#6A1B9A</color>
+    <color name="on_tertiary_container_dark">#E1BEE7</color>
+    
+    <!-- Error Colors - Dark Theme -->
+    <color name="error_dark">#F2B8B5</color>
+    <color name="on_error_dark">#601410</color>
+    <color name="error_container_dark">#8C1D18</color>
+    <color name="on_error_container_dark">#F9DEDC</color>
+    
+    <!-- Surface Colors - Dark Theme -->
+    <color name="surface_dark">#141218</color>
+    <color name="on_surface_dark">#E6E1E5</color>
+    <color name="surface_variant_dark">#49454F</color>
+    <color name="on_surface_variant_dark">#CAC4D0</color>
+    <color name="surface_container_dark">#1E1B20</color>
+    <color name="surface_container_high_dark">#28252A</color>
+    <color name="surface_container_highest_dark">#332F35</color>
+    
+    <!-- Background Colors - Dark Theme -->
+    <color name="background_dark">#141218</color>
+    <color name="on_background_dark">#E6E1E5</color>
+    
+    <!-- Outline Colors - Dark Theme -->
+    <color name="outline_dark">#938F99</color>
+    <color name="outline_variant_dark">#49454F</color>
+    
+    <!-- Message Bubble Colors - Dark Theme -->
+    <color name="sent_message_dark">#1976D2</color>
+    <color name="on_sent_message_dark">#FFFFFF</color>
+    <color name="received_message_dark">#2C2C2E</color>
+    <color name="on_received_message_dark">#E6E1E5</color>
+    
+    <!-- Additional UI Colors - Dark Theme -->
+    <color name="unread_indicator_dark">#90CAF9</color>
+    <color name="pinned_indicator_dark">#FFB74D</color>
+    <color name="muted_indicator_dark">#757575</color>
+    <color name="typing_indicator_dark">#81C784</color>
+    <color name="delivery_status_sent_dark">#81C784</color>
+    <color name="delivery_status_delivered_dark">#64B5F6</color>
+    <color name="delivery_status_failed_dark">#E57373</color>
+    <color name="delivery_status_pending_dark">#FFB74D</color>
+    
+    <!-- Divider and separator colors - Dark Theme -->
+    <color name="divider_dark">#1FFFFFFF</color>
+    
+    <!-- Shadow colors - Dark Theme -->
+    <color name="shadow_light_dark">#1AFFFFFF</color>
+    <color name="shadow_medium_dark">#33FFFFFF</color>
+    <color name="shadow_dark_dark">#4DFFFFFF</color>
+</resources>

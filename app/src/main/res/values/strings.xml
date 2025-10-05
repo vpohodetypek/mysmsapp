@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">MySMSapp</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+    <string name="search">Search</string>
+    <string name="no_messages">No messages yet</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="status_outbox">Sending…</string>
+    <string name="status_queued">Queued</string>
+    <string name="status_sent">Sent</string>
+    <string name="status_failed">Failed</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    
+    <!-- Missing strings for layouts -->
+    <string name="no_messages_icon_description">No messages icon</string>
+    <string name="new_message_fab_description">New message</string>
+    <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
+    
+    <!-- Onboarding strings -->
+    <string name="onboarding_welcome_title">Welcome to MySMSapp</string>
+    <string name="onboarding_welcome_description">Your new SMS app with modern features and beautiful design. Let\'s set it up for you!</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_skip">Skip Setup</string>
+    <string name="onboarding_cancel">Cancel</string>
+    
+    <string name="onboarding_permissions_title">Permissions Needed</string>
+    <string name="onboarding_permissions_description">To send and receive SMS messages, we need a few permissions. Don\'t worry, we\'ll only use them for SMS functionality.</string>
+    <string name="onboarding_grant_permissions">Grant Permissions</string>
+    <string name="onboarding_requesting_permissions">Requesting Permissions</string>
+    <string name="onboarding_permissions_please_grant">Please grant the required permissions to continue.</string>
+    
+    <string name="onboarding_default_sms_title">Set as Default SMS App</string>
+    <string name="onboarding_default_sms_description">To receive SMS messages, we need to be your default SMS app. This allows us to handle incoming messages.</string>
+    <string name="onboarding_set_default_sms">Set as Default</string>
+    <string name="onboarding_setting_default_sms">Setting Default SMS App</string>
+    <string name="onboarding_default_sms_please_set">Please set MySMSapp as your default SMS app.</string>
+    
+    <string name="onboarding_permissions_error_title">Permissions Required</string>
+    <string name="onboarding_permissions_error_description">Some permissions were denied. Please grant all required permissions to continue.</string>
+    <string name="onboarding_retry_permissions">Retry Permissions</string>
+    
+    <string name="onboarding_default_sms_error_title">Default App Required</string>
+    <string name="onboarding_default_sms_error_description">Please set MySMSapp as your default SMS app to receive messages.</string>
+    <string name="onboarding_retry_default_sms">Retry Setup</string>
+    
+    <string name="onboarding_retry">Retry</string>
+    <string name="onboarding_error_occurred">An error occurred</string>
+    
+    <!-- Sync progress strings -->
+    <string name="sync_progress_title">Syncing Messages</string>
+    <string name="sync_progress_description">We\'re importing your existing SMS messages. This may take a few moments.</string>
+    <string name="sync_completed_title">Sync Complete!</string>
+    <string name="sync_completed_description">All your messages have been imported successfully.</string>
+    <string name="sync_error_title">Sync Failed</string>
+    <string name="sync_error_description">There was an error syncing your messages.</string>
+    <string name="sync_cancelled_title">Sync Cancelled</string>
+    <string name="sync_cancelled_description">Message sync was cancelled.</string>
+    <string name="sync_error_message">An error occurred during sync</string>
+    <string name="sync_continue">Continue</string>
+    <string name="sync_retry">Retry</string>
+    <string name="sync_cancel">Cancel</string>
+    
+    <!-- General strings -->
+    <string name="app_logo_description">App logo</string>
+    <string name="error_icon_description">Error icon</string>
+    
+    <!-- Navigation -->
+    <string name="conversation_list_title">Conversations</string>
+    <string name="thread_title">Messages</string>
+    <string name="compose_title">New Message</string>
+    
+    <!-- Navigation Menu -->
+    <string name="nav_conversations">Conversations</string>
+    <string name="nav_compose">New Message</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About</string>
+</resources>

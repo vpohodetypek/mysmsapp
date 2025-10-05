@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/conversationListFragment">
+
+    <!-- Conversation List (Main Inbox) -->
+    <fragment
+        android:id="@+id/conversationListFragment"
+        android:name="com.example.mysmsapp.ui.conversations.ConversationListFragment"
+        android:label="@string/conversation_list_title"
+        tools:layout="@layout/fragment_conversation_list">
+
+        <action
+            android:id="@+id/action_conversationList_to_thread"
+            app:destination="@id/threadFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+
+        <action
+            android:id="@+id/action_conversationList_to_compose"
+            app:destination="@id/composeFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/slide_out_down"
+            app:popEnterAnim="@anim/slide_in_down"
+            app:popExitAnim="@anim/slide_out_up" />
+
+    </fragment>
+
+    <!-- Thread (Chat) Screen -->
+    <fragment
+        android:id="@+id/threadFragment"
+        android:name="com.example.mysmsapp.ui.thread.ThreadFragment"
+        android:label="@string/thread_title"
+        tools:layout="@layout/fragment_thread">
+
+        <argument
+            android:name="threadId"
+            app:argType="long" />
+
+        <argument
+            android:name="contactName"
+            app:argType="string"
+            android:defaultValue="" />
+
+        <argument
+            android:name="contactNumber"
+            app:argType="string" />
+
+        <action
+            android:id="@+id/action_thread_to_compose"
+            app:destination="@id/composeFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/slide_out_down"
+            app:popEnterAnim="@anim/slide_in_down"
+            app:popExitAnim="@anim/slide_out_up" />
+
+    </fragment>
+
+    <!-- Compose New Message -->
+    <fragment
+        android:id="@+id/composeFragment"
+        android:name="com.example.mysmsapp.ui.compose.ComposeFragment"
+        android:label="@string/compose_title"
+        tools:layout="@layout/fragment_compose">
+
+        <argument
+            android:name="recipientNumber"
+            app:argType="string"
+            android:defaultValue="" />
+
+        <argument
+            android:name="initialMessage"
+            app:argType="string"
+            android:defaultValue="" />
+
+        <action
+            android:id="@+id/action_compose_to_thread"
+            app:destination="@id/threadFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+
+    </fragment>
+
+</navigation>

@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Message Bubble Styles -->
+    <style name="MessageBubbleSent" parent="Widget.MaterialComponents.CardView">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">@dimen/message_margin_large</item>
+        <item name="android:layout_marginEnd">@dimen/message_margin_small</item>
+        <item name="android:layout_marginTop">@dimen/message_margin_small</item>
+        <item name="android:layout_marginBottom">@dimen/message_margin_small</item>
+        <item name="android:background">@drawable/message_bubble_sent</item>
+        <item name="android:padding">@dimen/message_padding</item>
+        <item name="android:elevation">@dimen/message_elevation</item>
+        <item name="android:maxWidth">@dimen/message_max_width</item>
+        <item name="android:minWidth">@dimen/message_min_width</item>
+    </style>
+
+    <style name="MessageBubbleReceived" parent="Widget.MaterialComponents.CardView">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">@dimen/message_margin_small</item>
+        <item name="android:layout_marginEnd">@dimen/message_margin_large</item>
+        <item name="android:layout_marginTop">@dimen/message_margin_small</item>
+        <item name="android:layout_marginBottom">@dimen/message_margin_small</item>
+        <item name="android:background">@drawable/message_bubble_received</item>
+        <item name="android:padding">@dimen/message_padding</item>
+        <item name="android:elevation">@dimen/message_elevation</item>
+        <item name="android:maxWidth">@dimen/message_max_width</item>
+        <item name="android:minWidth">@dimen/message_min_width</item>
+    </style>
+
+    <!-- Message Text Styles -->
+    <style name="MessageTextSent" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/on_sent_message</item>
+        <item name="android:textSize">@dimen/message_text_size</item>
+        <item name="android:lineSpacingExtra">@dimen/message_line_spacing</item>
+    </style>
+
+    <style name="MessageTextReceived" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/on_received_message</item>
+        <item name="android:textSize">@dimen/message_text_size</item>
+        <item name="android:lineSpacingExtra">@dimen/message_line_spacing</item>
+    </style>
+
+    <!-- Message Timestamp Styles -->
+    <style name="MessageTimestampSent" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textColor">@color/on_sent_message</item>
+        <item name="android:textSize">@dimen/message_timestamp_size</item>
+        <item name="android:alpha">0.7</item>
+    </style>
+
+    <style name="MessageTimestampReceived" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textColor">@color/on_received_message</item>
+        <item name="android:textSize">@dimen/message_timestamp_size</item>
+        <item name="android:alpha">0.7</item>
+    </style>
+
+    <!-- Conversation Item Styles -->
+    <style name="ConversationItem" parent="Widget.MaterialComponents.CardView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_margin">@dimen/conversation_item_margin</item>
+        <item name="android:padding">@dimen/conversation_item_padding</item>
+        <item name="android:elevation">@dimen/conversation_item_elevation</item>
+        <item name="android:background">@drawable/conversation_item_background</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+    </style>
+
+    <style name="ConversationItemPinned" parent="ConversationItem">
+        <item name="android:background">@drawable/conversation_item_pinned_background</item>
+    </style>
+
+    <!-- Contact Avatar Styles -->
+    <style name="ContactAvatar" parent="Widget.MaterialComponents.CircularProgressIndicator">
+        <item name="android:layout_height">@dimen/contact_avatar_size</item>
+        <item name="android:background">@drawable/contact_avatar_background</item>
+        <item name="android:scaleType">centerCrop</item>
+    </style>
+
+    <style name="ContactAvatarLarge" parent="ContactAvatar">
+        <item name="android:layout_width">@dimen/contact_avatar_size_large</item>
+        <item name="android:layout_height">@dimen/contact_avatar_size_large</item>
+    </style>
+
+    <!-- Circular Shape for ShapeableImageView -->
+    <style name="CircularShapeOverlay">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Button Styles -->
+    <style name="ButtonPrimary" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/on_primary</item>
+        <item name="android:textSize">@dimen/button_text_size</item>
+        <item name="android:paddingStart">@dimen/button_padding_horizontal</item>
+        <item name="android:paddingEnd">@dimen/button_padding_horizontal</item>
+        <item name="android:paddingTop">@dimen/button_padding_vertical</item>
+        <item name="android:paddingBottom">@dimen/button_padding_vertical</item>
+        <item name="android:elevation">@dimen/button_elevation</item>
+        <item name="android:minWidth">@dimen/button_min_width</item>
+    </style>
+
+    <style name="ButtonSecondary" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:textSize">@dimen/button_text_size</item>
+        <item name="android:paddingStart">@dimen/button_padding_horizontal</item>
+        <item name="android:paddingEnd">@dimen/button_padding_horizontal</item>
+        <item name="android:paddingTop">@dimen/button_padding_vertical</item>
+        <item name="android:paddingBottom">@dimen/button_padding_vertical</item>
+        <item name="android:minWidth">@dimen/button_min_width</item>
+        <item name="strokeColor">@color/primary</item>
+    </style>
+
+    <style name="ButtonFloating" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="backgroundTint">@color/primary</item>
+        <item name="tint">@color/on_primary</item>
+        <item name="elevation">@dimen/fab_elevation</item>
+        <item name="pressedTranslationZ">@dimen/fab_pressed_elevation</item>
+    </style>
+
+    <!-- Input Field Styles -->
+    <style name="InputField" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_margin">@dimen/input_field_margin</item>
+        <item name="boxStrokeColor">@color/primary</item>
+        <item name="hintTextColor">@color/on_surface_variant</item>
+        <item name="android:textSize">@dimen/input_text_size</item>
+    </style>
+
+    <style name="InputFieldMessage" parent="InputField">
+        <item name="android:minHeight">@dimen/message_input_min_height</item>
+        <item name="android:maxHeight">@dimen/message_input_max_height</item>
+        <item name="android:inputType">textMultiLine</item>
+        <item name="android:maxLines">4</item>
+        <item name="android:scrollbars">vertical</item>
+    </style>
+
+    <!-- Chip Styles -->
+    <style name="ChipRecipient" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_margin">@dimen/chip_margin</item>
+        <item name="android:background">@drawable/chip_recipient_background</item>
+        <item name="android:textColor">@color/on_primary</item>
+        <item name="android:textSize">@dimen/chip_text_size</item>
+        <item name="chipIconTint">@color/on_primary</item>
+        <item name="closeIconTint">@color/on_primary</item>
+    </style>
+
+    <!-- Badge Styles -->
+    <style name="BadgeUnread" parent="Widget.MaterialComponents.Badge">
+        <item name="android:layout_width">@dimen/badge_size</item>
+        <item name="android:layout_height">@dimen/badge_size</item>
+        <item name="android:background">@drawable/badge_unread_background</item>
+        <item name="android:textColor">@color/on_primary</item>
+        <item name="android:textSize">@dimen/badge_text_size</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- Toolbar Styles -->
+    <style name="ToolbarMain" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">?attr/actionBarSize</item>
+        <item name="android:background">@color/surface</item>
+        <item name="android:elevation">@dimen/toolbar_elevation</item>
+        <item name="titleTextColor">@color/on_surface</item>
+        <item name="subtitleTextColor">@color/on_surface_variant</item>
+    </style>
+
+    <!-- Card Styles -->
+    <style name="CardConversation" parent="Widget.MaterialComponents.CardView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_margin">@dimen/card_margin</item>
+        <item name="android:elevation">@dimen/card_elevation</item>
+        <item name="android:background">@drawable/card_background</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+    </style>
+
+    <!-- Divider Styles -->
+    <style name="DividerHorizontal">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/outline_variant</item>
+    </style>
+
+    <style name="DividerVertical">
+        <item name="android:layout_width">1dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:background">@color/outline_variant</item>
+    </style>
+
+    <!-- Progress Indicator Styles -->
+    <style name="ProgressIndicator" parent="Widget.MaterialComponents.CircularProgressIndicator">
+        <item name="android:layout_width">@dimen/progress_indicator_size</item>
+        <item name="android:layout_height">@dimen/progress_indicator_size</item>
+        <item name="indicatorColor">@color/primary</item>
+        <item name="trackColor">@color/surface_variant</item>
+    </style>
+
+    <!-- Empty State Styles -->
+    <style name="EmptyStateText" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/on_surface_variant</item>
+        <item name="android:textSize">@dimen/empty_state_text_size</item>
+        <item name="android:gravity">center</item>
+        <item name="android:alpha">0.6</item>
+    </style>
+
+    <!-- Search Styles -->
+    <style name="SearchView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_margin">@dimen/search_margin</item>
+        <item name="android:background">@drawable/search_background</item>
+        <item name="android:textColor">@color/on_surface</item>
+        <item name="android:textColorHint">@color/on_surface_variant</item>
+        <item name="android:textSize">@dimen/search_text_size</item>
+    </style>
+
+    <!-- App Bar Overlay Styles -->
+    <style name="Theme.MySMSapp.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="Theme.MySMSapp.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+</resources>

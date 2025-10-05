@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="48dp"
+    android:layout_height="48dp">
+
+    <!-- Contact photo (when available) -->
+    <ImageView
+        android:id="@+id/contact_photo"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:background="@drawable/avatar_circle"
+        android:visibility="gone" />
+
+    <!-- Color circle with letter (when no photo but has name) -->
+    <LinearLayout
+        android:id="@+id/letter_avatar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:background="@drawable/avatar_circle_colored"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/letter_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="A"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- Number avatar (when only number available) -->
+    <ImageView
+        android:id="@+id/number_avatar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@android:drawable/ic_menu_myplaces"
+        android:background="@drawable/avatar_circle_number"
+        android:scaleType="centerInside"
+        android:visibility="gone" />
+
+</FrameLayout>

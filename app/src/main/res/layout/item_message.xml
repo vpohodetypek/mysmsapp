@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <!-- Message bubble container -->
+    <LinearLayout
+        android:id="@+id/message_bubble_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="start">
+
+        <!-- Message bubble -->
+        <LinearLayout
+            android:id="@+id/message_bubble"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/message_bubble_received"
+            android:padding="12dp"
+            android:layout_marginBottom="4dp"
+            android:maxWidth="280dp">
+
+            <TextView
+                android:id="@+id/message_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Message text here"
+                android:textSize="16sp"
+                android:textColor="@color/message_text_received" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Timestamp container for alignment -->
+    <LinearLayout
+        android:id="@+id/timestamp_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="start">
+        
+        <TextView
+            android:id="@+id/timestamp_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Today 10:30 AM"
+            android:textSize="12sp"
+            android:textColor="@color/message_timestamp"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp" />
+            
+    </LinearLayout>
+
+</LinearLayout>
